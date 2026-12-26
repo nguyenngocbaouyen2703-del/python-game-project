@@ -1,0 +1,1 @@
+# TODO: list actual game dependencies (e.g., pygame)
